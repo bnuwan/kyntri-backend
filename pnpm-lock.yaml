@@ -193,15 +193,6 @@ importers:
       '@hookform/resolvers':
         specifier: ^3.1.1
         version: 3.10.0(react-hook-form@7.62.0(react@18.3.1))
-      '@kyntri/auth':
-        specifier: workspace:*
-        version: link:../packages/auth
-      '@kyntri/types':
-        specifier: workspace:*
-        version: link:../packages/types
-      '@kyntri/utils':
-        specifier: workspace:*
-        version: link:../packages/utils
       '@tanstack/react-query':
         specifier: ^4.29.19
         version: 4.40.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
