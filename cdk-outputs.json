@@ -1,0 +1,14 @@
+{
+  "Kyntri-dev": {
+    "ApiEndpoint4F160690": "https://lcxy9q6auf.execute-api.us-east-2.amazonaws.com/dev/",
+    "EventBusName": "kyntri-events-dev",
+    "UserPoolClientId": "25fhnl5pnoks6frkmbmret9m0n",
+    "AttachmentsBucketName": "kyntri-attachments-dev-337909771331",
+    "SharedLayerArn": "arn:aws:lambda:us-east-2:337909771331:layer:SharedLayer27DFABF0:1",
+    "UserPoolId": "us-east-2_KfCB7sfIX",
+    "ApiUrl": "https://lcxy9q6auf.execute-api.us-east-2.amazonaws.com/dev/",
+    "IdentityPoolId": "us-east-2:5a0979ca-0cbd-463e-bfac-8d57e19a933d",
+    "LambdaRoleArn": "arn:aws:iam::337909771331:role/Kyntri-dev-LambdaExecutionRoleD5C26073-P5FyqePEsQ1O",
+    "MainTableName": "kyntri-main-dev"
+  }
+}

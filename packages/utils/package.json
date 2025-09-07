@@ -1,0 +1,25 @@
+{
+  "name": "@kyntri/utils",
+  "version": "0.1.0",
+  "description": "Common utilities for Kyntri platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@kyntri/types": "workspace:*",
+    "crypto-js": "^4.1.1",
+    "ulid": "^2.3.0",
+    "zod": "^3.21.4"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.1.1",
+    "@types/node": "^20.3.1",
+    "typescript": "^5.1.6"
+  }
+}

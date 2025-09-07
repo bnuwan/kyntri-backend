@@ -1,0 +1,25 @@
+{
+  "name": "@kyntri/auth",
+  "version": "0.1.0",
+  "description": "Authentication utilities for Kyntri platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@kyntri/types": "workspace:*",
+    "aws-jwt-verify": "^4.0.1",
+    "jsonwebtoken": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.119",
+    "@types/jsonwebtoken": "^9.0.2",
+    "@types/node": "^20.3.1",
+    "typescript": "^5.1.6"
+  }
+}

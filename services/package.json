@@ -1,0 +1,30 @@
+{
+  "name": "@kyntri/services",
+  "version": "0.1.0",
+  "description": "Lambda handlers and services for Kyntri platform",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@kyntri/types": "workspace:*",
+    "@kyntri/auth": "workspace:*",
+    "@kyntri/utils": "workspace:*",
+    "@aws-sdk/client-dynamodb": "^3.363.0",
+    "@aws-sdk/lib-dynamodb": "^3.363.0",
+    "@aws-sdk/client-s3": "^3.363.0",
+    "@aws-sdk/s3-request-presigner": "^3.363.0",
+    "@aws-sdk/client-eventbridge": "^3.363.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.363.0",
+    "aws-lambda": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.119",
+    "@types/node": "^20.3.1",
+    "typescript": "^5.1.6"
+  }
+}
