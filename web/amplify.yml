@@ -6,12 +6,13 @@ applications:
         preBuild:
           commands:
             - npm install -g pnpm
-            - echo "Current directory:" && pwd && ls -la
-            - echo "Parent directory:" && ls -la ..
-            - pnpm install --no-frozen-lockfile --prefer-offline
+            - echo "Installing from monorepo root..."
+            - cd /codebuild/output/src*/src/kyntri-web && pnpm install --frozen-lockfile
+            - echo "Returning to web directory..."
+            - cd web
         build:
           commands:
-            - echo "Starting build..."
+            - echo "Starting build from web directory..."
             - pnpm run build
       artifacts:
         baseDirectory: dist
@@ -19,4 +20,5 @@ applications:
           - '**/*'
       cache:
         paths:
+          - ../node_modules/**/*
           - node_modules/**/*
